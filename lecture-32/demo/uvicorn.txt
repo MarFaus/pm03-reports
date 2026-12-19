@@ -1,0 +1,9 @@
+INFO:     Started server process [37152]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8001 (Press CTRL+C to quit)
+INFO:     127.0.0.1:60235 - "GET /demo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60237 - "GET /demo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60239 - "GET /demo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60241 - "GET /demo?fail=true HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:60243 - "GET /metrics HTTP/1.1" 200 OK
